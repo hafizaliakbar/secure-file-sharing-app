@@ -1,0 +1,20 @@
+{
+    "paths": {
+        "keys_folder": "keys/",
+        "files_folder": "files/",
+        "packages_folder": "packages/",
+        "logs_folder": "logs/",
+        "database_path": "database/sfs.db"
+    },
+    "security": {
+        "mfa_enabled": true,
+        "password_hash_type": "SHA-512",
+        "max_file_size_mb": 10,
+        "min_password_length": 8
+    },
+    "appearance": {
+        "default_theme": "dark",
+        "window_width": 1200,
+        "window_height": 900
+    }
+}
