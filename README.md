@@ -6,9 +6,9 @@ A desktop application for **end-to-end encrypted file sharing**, built in Python
 
 ## Screenshots
 
-<!-- TODO: add 2-3 screenshots of the app here, e.g. -->
-<!-- ![Login screen](docs/screenshots/login.png) -->
-<!-- ![File manager](docs/screenshots/file_manager.png) -->
+<img width="1919" height="1044" alt="image" src="https://github.com/user-attachments/assets/5b103b37-0c0c-48de-9cba-4c9d083a4ac9" />
+<img width="1919" height="1043" alt="image" src="https://github.com/user-attachments/assets/a70db60a-0803-4f03-981b-47c97daea8bd" />
+
 
 ## Features
 
