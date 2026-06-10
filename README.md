@@ -2,7 +2,7 @@
 
 A desktop application for **end-to-end encrypted file sharing**, built in Python. Files are encrypted per-recipient using hybrid AES-256-GCM + RSA-2048 cryptography, with multi-factor authentication, integrity verification, and tamper-evident audit logging.
 
-> Built as the Information Security final project at COMSATS University Islamabad (Lahore Campus) by **Hafiz Ali Akbar** and **Fakeha Mazhar**.
+> Built as the Information Security final project at COMSATS University Islamabad (Lahore Campus) by **Hafiz Ali Akbar** 
 
 ## Screenshots
 
